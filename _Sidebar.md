@@ -20,6 +20,6 @@
 [reportto]: https://github.com/marthijn/Sidio.Web.Security/wiki/Report%E2%80%90To
 [xxssprotection]: https://github.com/marthijn/Sidio.Web.Security/wiki/X%E2%80%90XSS%E2%80%90Protection
 [html]: https://github.com/marthijn/Sidio.Web.Security/wiki/HTML
-[reporting: https://github.com/marthijn/Sidio.Web.Security/wiki/Reporting-API
+[reporting]: https://github.com/marthijn/Sidio.Web.Security/wiki/Reporting-API
 [cookies]: https://github.com/marthijn/Sidio.Web.Security/wiki/Cookies
 [testing]: https://github.com/marthijn/Sidio.Web.Security/wiki/Testing
