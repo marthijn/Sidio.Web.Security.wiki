@@ -8,7 +8,7 @@
 
 [home]: https://github.com/marthijn/Sidio.Web.Security/wiki
 [httpheaders]: https://github.com/marthijn/Sidio.Web.Security/wiki/HTTP-headers
-[xframeoptions]: https://github.com/marthijn/Sidio.Web.Security/wiki/X-Frame-Options
+[xframeoptions]: https://github.com/marthijn/Sidio.Web.Security/wiki/X%E2%80%90Frame%E2%80%90Options
 [referrerpolicy]: https://github.com/marthijn/Sidio.Web.Security/wiki/Referrer-Policy
 [cookies]: https://github.com/marthijn/Sidio.Web.Security/wiki/Cookies
 [testing]: https://github.com/marthijn/Sidio.Web.Security/wiki/Testing
