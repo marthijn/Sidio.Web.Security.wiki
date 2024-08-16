@@ -3,6 +3,7 @@
   * [Content-Security-Policy][contentsecuritypolicy]
   * [Referrer-Policy][referrerpolicy]
   * [Report-To][reportto]
+  * [X-Content-Type-Options][xcontenttypeoptions]
   * [X-Frame-Options][xframeoptions]
 * [HTML][html]
 * [Cookies][cookies]
@@ -11,6 +12,7 @@
 [home]: https://github.com/marthijn/Sidio.Web.Security/wiki
 [httpheaders]: https://github.com/marthijn/Sidio.Web.Security/wiki/HTTP-headers
 [contentsecuritypolicy]: https://github.com/marthijn/Sidio.Web.Security/wiki/Content%E2%80%90Security%E2%80%90Policy
+[xcontenttypeoptions]: https://github.com/marthijn/Sidio.Web.Security/wiki/X%E2%80%90Content%E2%80%90Type%E2%80%90Options
 [xframeoptions]: https://github.com/marthijn/Sidio.Web.Security/wiki/X%E2%80%90Frame%E2%80%90Options
 [referrerpolicy]: https://github.com/marthijn/Sidio.Web.Security/wiki/Referrer-Policy
 [reportto]: https://github.com/marthijn/Sidio.Web.Security/wiki/Report%E2%80%90To
