@@ -2,6 +2,16 @@ The Referrer-Policy controls how much referrer information should be included wi
 
 # Usage
 ## Header
+Default usage:
+```csharp
+app.UseReferrerPolicy();
+```
+With options:
+```csharp
+{
+    Policy = ReferrerPolicy.NoReferrer,
+});
+```
 
 ## HTML
 
