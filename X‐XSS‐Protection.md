@@ -12,8 +12,16 @@ With options:
 ```csharp
 app.UseXXssProtection(new XXssProtectionHeaderOptions
 {
-    Block = true,
     Enabled = true,
+    Block = true,
+});
+```
+
+```csharp
+app.UseXXssProtection(new XXssProtectionHeaderOptions
+{
+    Enabled = true,
+    ReportUri = "/Home/Report",
 });
 ```
 
