@@ -1,6 +1,6 @@
 * [Home][home]
 * [HTTP headers][httpheaders]
-  * [Content-Security-Policy][contentesecuritypolicy]
+  * [Content-Security-Policy][contentsecuritypolicy]
   * [X-Frame-Options][xframeoptions]
 * [HTML][html]
   * [Referrer Policy][referrerpolicy]
