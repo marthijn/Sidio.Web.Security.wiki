@@ -1,9 +1,9 @@
 * [Home][home]
 * [HTTP headers][httpheaders]
   * [Content-Security-Policy][contentsecuritypolicy]
+  * [Referrer Policy][referrerpolicy]
   * [X-Frame-Options][xframeoptions]
 * [HTML][html]
-  * [Referrer Policy][referrerpolicy]
 * [Cookies][cookies]
 * [Testing][testing]
 
