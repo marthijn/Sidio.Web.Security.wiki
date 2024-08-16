@@ -10,7 +10,7 @@ With options:
 ```csharp
 app.UseReferrerPolicy(new ReferrerPolicyHeaderOptions
 {
-    Policy = ReferrerPolicy.NoReferrer,
+    Policies = [ReferrerPolicy.NoReferrer],
 });
 ```
 
