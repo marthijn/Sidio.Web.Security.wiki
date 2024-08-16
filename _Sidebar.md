@@ -5,6 +5,7 @@
   * [Report-To][reportto]
   * [X-Content-Type-Options][xcontenttypeoptions]
   * [X-Frame-Options][xframeoptions]
+  * [X-XSS-Protection][xxssprotection]
 * [HTML][html]
 * [Cookies][cookies]
 * [Testing][testing]
@@ -16,6 +17,7 @@
 [xframeoptions]: https://github.com/marthijn/Sidio.Web.Security/wiki/X%E2%80%90Frame%E2%80%90Options
 [referrerpolicy]: https://github.com/marthijn/Sidio.Web.Security/wiki/Referrer%E2%80%90Policy
 [reportto]: https://github.com/marthijn/Sidio.Web.Security/wiki/Report%E2%80%90To
+[xxssprotection]: https://github.com/marthijn/Sidio.Web.Security/wiki/X%E2%80%90XSS%E2%80%90Protection
 [html]: https://github.com/marthijn/Sidio.Web.Security/wiki/HTML
 [cookies]: https://github.com/marthijn/Sidio.Web.Security/wiki/Cookies
 [testing]: https://github.com/marthijn/Sidio.Web.Security/wiki/Testing
