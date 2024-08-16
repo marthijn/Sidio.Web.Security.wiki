@@ -14,7 +14,7 @@
 [contentsecuritypolicy]: https://github.com/marthijn/Sidio.Web.Security/wiki/Content%E2%80%90Security%E2%80%90Policy
 [xcontenttypeoptions]: https://github.com/marthijn/Sidio.Web.Security/wiki/X%E2%80%90Content%E2%80%90Type%E2%80%90Options
 [xframeoptions]: https://github.com/marthijn/Sidio.Web.Security/wiki/X%E2%80%90Frame%E2%80%90Options
-[referrerpolicy]: https://github.com/marthijn/Sidio.Web.Security/wiki/Referrer-Policy
+[referrerpolicy]: https://github.com/marthijn/Sidio.Web.Security/wiki/Referrer%E2%80%90Policy
 [reportto]: https://github.com/marthijn/Sidio.Web.Security/wiki/Report%E2%80%90To
 [html]: https://github.com/marthijn/Sidio.Web.Security/wiki/HTML
 [cookies]: https://github.com/marthijn/Sidio.Web.Security/wiki/Cookies
