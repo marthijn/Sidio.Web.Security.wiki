@@ -15,6 +15,7 @@ app.UseReferrerPolicy(new ReferrerPolicyHeaderOptions
 ```
 
 ## HTML
+_This is not supported yet_
 
 # Documentation
 - [Mozilla web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy)
