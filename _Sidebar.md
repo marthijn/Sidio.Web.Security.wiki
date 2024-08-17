@@ -19,7 +19,7 @@
 [xframeoptions]: https://github.com/marthijn/Sidio.Web.Security/wiki/X%E2%80%90Frame%E2%80%90Options
 [referrerpolicy]: https://github.com/marthijn/Sidio.Web.Security/wiki/Referrer%E2%80%90Policy
 [reportto]: https://github.com/marthijn/Sidio.Web.Security/wiki/Report%E2%80%90To
-[stricttransportsecurity]: 
+[stricttransportsecurity]: https://github.com/marthijn/Sidio.Web.Security/wiki/Strict%E2%80%90Transport%E2%80%90Security-(HSTS)
 [xxssprotection]: https://github.com/marthijn/Sidio.Web.Security/wiki/X%E2%80%90XSS%E2%80%90Protection
 [html]: https://github.com/marthijn/Sidio.Web.Security/wiki/HTML
 [reporting]: https://github.com/marthijn/Sidio.Web.Security/wiki/Reporting-API
