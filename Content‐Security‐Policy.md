@@ -53,5 +53,5 @@ Then add the nonce taghelper `asp-add-nonce="true"` to the script or style tag:
 # Reporting
 See the [Reporting API](Reporting-API) for more information.
 
-# Documentation
+# References
 - [Mozilla web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy)

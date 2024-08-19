@@ -35,7 +35,7 @@ See also:
 - [Report class](https://github.com/marthijn/Sidio.Web.Security/blob/main/src/Sidio.Web.Security.AspNetCore/Reporting/Report.cs)
 - [Reports class](https://github.com/marthijn/Sidio.Web.Security/blob/main/src/Sidio.Web.Security.AspNetCore/Reporting/Reports.cs)
 
-# Documentation
+# References
 - [Mozilla web docs: Report To](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/report-to)
 - [Mozilla web docs: Reporting API](https://developer.mozilla.org/en-US/docs/Web/API/Reporting_API)
 - [W3C](https://www.w3.org/TR/reporting-1/)

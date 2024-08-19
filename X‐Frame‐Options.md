@@ -15,5 +15,5 @@ app.UseXFrameOptions(new XFrameOptionsHeaderOptions
 });
 ```
 
-# Documentation
+# References
 - [Mozilla web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options)

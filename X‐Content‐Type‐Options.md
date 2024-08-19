@@ -7,5 +7,5 @@ The header allows you to avoid MIME type sniffing by saying that the MIME types 
 app.UseXContentTypeOptions();
 ```
 
-# Documentation
+# References
 - [Mozilla web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options)

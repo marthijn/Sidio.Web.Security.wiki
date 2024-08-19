@@ -4,5 +4,5 @@ endpoints for an origin.
 # Usage
 See the [Reporting API](Reporting-API).
 
-# Documentation
+# References
 - [Mozilla web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy/report-to)

@@ -4,7 +4,7 @@ The HTTP X-XSS-Protection response header was a feature of Internet Explorer, Ch
 
 # Usage
 ## Header
-Default usage:
+Default usage (i.e. `1; mode=block`):
 ```csharp
 app.UseXXssProtection();
 ```
@@ -25,5 +25,5 @@ app.UseXXssProtection(new XXssProtectionHeaderOptions
 });
 ```
 
-# Documentation
+# References
 - [Mozilla web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-XSS-Protection)
