@@ -12,7 +12,9 @@ With options:
 ```csharp
 app.UseStrictTransportSecurity(new StrictTransportSecurityHeaderOptions
 {
-    MaxAge = 0, // 0 will immediately expire the header, might be handy for testing
+    // MaxAge set to 0 will immediately expire the header, might be handy for testing.
+    // It is not recommended for production.
+    MaxAge = 0,
     IncludeSubDomains = false,
     Preload = true,
 });
