@@ -12,7 +12,7 @@ With options:
 ```csharp
 app.UseStrictTransportSecurity(new StrictTransportSecurityHeaderOptions
 {
-    MaxAge = 0,
+    MaxAge = 0, // 0 will immediately expire the header, might be handy for testing
     IncludeSubDomains = false,
     Preload = true,
 });
