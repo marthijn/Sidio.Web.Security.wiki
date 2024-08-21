@@ -11,7 +11,7 @@ With options:
 ```csharp
 app.UseXFrameOptions(new XFrameOptionsHeaderOptions
 {
-    Directive = XFrameOptionsHeaderOptions.XFrameOptionsDirective.SameOrigin
+    Directive = XFrameOptions.SameOrigin
 });
 ```
 
