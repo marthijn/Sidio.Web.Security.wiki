@@ -15,5 +15,12 @@ app.UseXFrameOptions(new XFrameOptionsHeaderOptions
 });
 ```
 
+## Content security policy equivalent
+It is recommended to use both X-Frame-Options and [Content security policy](Content%E2%80%90Security%E2%80%90Policy) to control site embedding, since X-Frame-Options supports older browsers. The CSP equivalent is as follows:
+| X-Frame-Options | CSP |
+|-----|-----|
+| `DENY` | `frame-ancestors 'none'` |
+| `SAMEORIGIN` | `frame-ancestors 'self'` |
+
 # References
 - [Mozilla web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options)
