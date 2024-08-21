@@ -9,4 +9,4 @@ The following headers are supported by this package:
 - [X-XSS-Protection (deprecated)](X%E2%80%90XSS%E2%80%90Protection)
 
 # Recommended configuration
-todo
+See [recommended configuration for ASP.NET Core)(Recommended-configuration-for-ASP.NET-Core).
