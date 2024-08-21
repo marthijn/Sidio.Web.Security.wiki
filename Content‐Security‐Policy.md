@@ -55,3 +55,4 @@ See the [Reporting API](Reporting-API) for more information.
 
 # References
 - [Mozilla web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy)
+- [OWASP CSP cheatsheet](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html)
