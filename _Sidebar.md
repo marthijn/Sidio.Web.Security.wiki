@@ -1,5 +1,6 @@
 * [Home][home]
 * [Getting started][gettingstarted]
+  * [Recommended configuration][recommendedconfiguration]
 * [HTTP headers][httpheaders]
   * [Content-Security-Policy][contentsecuritypolicy]
   * [Referrer-Policy][referrerpolicy]
@@ -15,6 +16,7 @@
 
 [home]: https://github.com/marthijn/Sidio.Web.Security/wiki
 [gettingstarted]: https://github.com/marthijn/Sidio.Web.Security/wiki/Getting-started
+[recommendedconfiguration]: https://github.com/marthijn/Sidio.Web.Security/wiki/Recommended-configuration-for-ASP.NET-Core
 [httpheaders]: https://github.com/marthijn/Sidio.Web.Security/wiki/HTTP-headers
 [contentsecuritypolicy]: https://github.com/marthijn/Sidio.Web.Security/wiki/Content%E2%80%90Security%E2%80%90Policy
 [xcontenttypeoptions]: https://github.com/marthijn/Sidio.Web.Security/wiki/X%E2%80%90Content%E2%80%90Type%E2%80%90Options
