@@ -6,3 +6,6 @@ The following headers are supported by this package:
 - [X-Content-Type-Options](X%E2%80%90Content%E2%80%90Type%E2%80%90Options)
 - [X-Frame-Options](X%E2%80%90Frame%E2%80%90Options)
 - [X-XSS-Protection (deprecated)](X%E2%80%90XSS%E2%80%90Protection)
+
+# Recommended configuration
+todo
