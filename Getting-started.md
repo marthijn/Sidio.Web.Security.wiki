@@ -5,7 +5,7 @@
 app.UseXFrameOptions();
 ```
 3. Run your application and check the response headers in the browser's developer tools.
-4. View and configure the [recommended configuration](HTTP-headers#recommended-configuration) in your application.
+4. View and configure the [recommended configuration](Recommended-configuration-for-ASP.NET-Core) in your application.
 
 ## Online validation tools
 When your website is live, you can use the following online tools to validate your security headers:
