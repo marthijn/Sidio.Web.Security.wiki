@@ -53,6 +53,22 @@ Then add the nonce taghelper `asp-add-nonce="true"` to the script or style tag:
 # Reporting
 See the [Reporting API](Reporting-API) for more information.
 
+# Predefined policies
+__[Browser link](https://learn.microsoft.com/en-us/aspnet/core/client-side/using-browserlink)__:
+```cshtml
+app.UseContentSecurityPolicy(
+    (services, b) =>
+    {
+        // .. csp policies .. 
+         
+        // Use the Browser link policy in development mode only!
+        if (app.Environment.IsDevelopment())
+        {
+            b.AppendBrowserLinkPolicy();
+        }
+    });
+```
+
 # References
 - [Mozilla web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy)
 - [OWASP CSP cheatsheet](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html)
