@@ -10,6 +10,7 @@
   * [X-Frame-Options][xframeoptions]
   * [X-XSS-Protection][xxssprotection]
 * [HTML][html]
+  * [Subresource integrity][subresourceintegrity]
 * [Reporting][reporting]
 * [Cookies][cookies]
 * [Testing][testing]
@@ -26,6 +27,7 @@
 [stricttransportsecurity]: https://github.com/marthijn/Sidio.Web.Security/wiki/Strict%E2%80%90Transport%E2%80%90Security-(HSTS)
 [xxssprotection]: https://github.com/marthijn/Sidio.Web.Security/wiki/X%E2%80%90XSS%E2%80%90Protection
 [html]: https://github.com/marthijn/Sidio.Web.Security/wiki/HTML
+[subresourceintegrity]: https://github.com/marthijn/Sidio.Web.Security/wiki/Subresource-integrity
 [reporting]: https://github.com/marthijn/Sidio.Web.Security/wiki/Reporting-API
 [cookies]: https://github.com/marthijn/Sidio.Web.Security/wiki/Cookies
 [testing]: https://github.com/marthijn/Sidio.Web.Security/wiki/Testing
