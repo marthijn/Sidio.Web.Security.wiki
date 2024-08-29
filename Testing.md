@@ -44,3 +44,4 @@ public sealed class HomeControllerTests : IClassFixture<WebApplicationFactory<Pr
 ```
 
 ⚠️ This package is still under construction and might be subject to change.
+For the latest syntax, see [this example](https://github.com/marthijn/Sidio.Web.Security/blob/main/src/Sidio.Web.Security.Examples.AspNetCore.Tests/Controllers/HomeControllerTests.cs).

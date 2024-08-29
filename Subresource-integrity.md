@@ -50,5 +50,29 @@ builder.Services
 resource can be malicious at the time the resource is requested, this feature is not 100% secure. It
 is recommended to generate and apply the SRI hashes manually.
 
+The testing library can be used to verify all script tags have the integrity attribute applied:
+```csharp
+public async Task MyControllerAction_ReturnsView()
+{
+    // arrange
+    var client = _factory.CreateClient();
+
+    // act
+    var response = await client.GetAsync("/Home/Index");
+
+    // assert
+    response.IsSuccessStatusCode.Should().BeTrue();
+
+    var content = await response.Content.ReadAsStringAsync();
+    var scripts = HtmlParser.ExtractScriptTags(content);
+    scripts.ShouldNotBeEmpty();
+    scripts.ShouldAllHaveNonceAttribute(); // check for nonce attribute
+    scripts.FromExternalOrigin // check all external scripts
+        .ShouldNotBeEmpty()
+        .ShouldAllHaveIntegrityAttribute()
+        .ShouldAllHaveCrossOriginAttribute();
+}
+```
+
 # References
 - [Mozilla web docs](https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity)
