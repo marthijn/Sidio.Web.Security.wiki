@@ -50,7 +50,7 @@ builder.Services
 resource can be malicious at the time the resource is requested, this feature is not 100% secure. It
 is recommended to generate and apply the SRI hashes manually.
 
-The testing library can be used to verify all script tags have the integrity attribute applied:
+The [testing library](Testing) can be used to verify all script tags have the integrity attribute applied:
 ```csharp
 public async Task MyControllerAction_ReturnsView()
 {
