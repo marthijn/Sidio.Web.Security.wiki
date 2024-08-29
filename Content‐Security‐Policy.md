@@ -58,7 +58,7 @@ the tag helpers:
 builder.Services
     .ConfigureTagHelpers(
         x => x.AutoApplyNonce = true;
-    )
+    );
 ```
 
 # Reporting
