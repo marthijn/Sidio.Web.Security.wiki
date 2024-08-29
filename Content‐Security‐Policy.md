@@ -27,7 +27,7 @@ app.UseContentSecurityPolicy(
             );
         
         b.AddScriptSrc(x => x
-            .AddNonce(services) // allows the use of a cryptographic nonce for (inline) scripts and styles
+            .AddNonce(services) // allows the use of a cryptographic nonce for (inline) scripts and/or styles
             );        
 
         // reporting instructions, see the Reporting API
@@ -44,10 +44,21 @@ the tag helpers in the `_ViewImports.cshtml`:
 @addTagHelper *, Sidio.Web.Security.AspNetCore
 ```
 
+### Manually add nonce attributes
 Then add the nonce taghelper `asp-add-nonce="true"` to the script or style tag:
 ```cshtml
 <link rel="stylesheet" href="~/bootstrap.min.css" asp-add-nonce="true" />
 <script src="~/site.js" asp-add-nonce="true"></script>
+```
+
+### Automatically add nonce attributes
+Alternatively, the nonce attribute can be applied automatically to all script and style tags by configuring 
+the tag helpers:
+```csharp
+builder.Services
+    .ConfigureTagHelpers(
+        x => x.AutoApplyNonce = true;
+    )
 ```
 
 # Reporting
