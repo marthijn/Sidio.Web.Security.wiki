@@ -41,6 +41,10 @@ The `script-src` and `style-src` directives can be provided with a nonce. This n
 generated for each request. The nonce is added to the script or style tag in the `nonce` attribute. First register
 the tag helpers in the `_ViewImports.cshtml`:
 ```cshtml
+@* add specific tag helper *@
+@addTagHelper Sidio.Web.Security.AspNetCore.Html.NonceTagHelper, Sidio.Web.Security.AspNetCore
+
+@* add all tag helpers *@
 @addTagHelper *, Sidio.Web.Security.AspNetCore
 ```
 

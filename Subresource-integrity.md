@@ -5,6 +5,10 @@ a cryptographic hash that a fetched resource must match.
 # Usage
 First register the tag helpers in the `_ViewImports.cshtml`:
 ```cshtml
+@* add specific tag helper *@
+@addTagHelper Sidio.Web.Security.AspNetCore.Html.SubresourceIntegrityTagHelper, Sidio.Web.Security.AspNetCore
+
+@* add all tag helpers *@
 @addTagHelper *, Sidio.Web.Security.AspNetCore
 ```
 
