@@ -9,5 +9,8 @@ is set to `true`, and the `MinimumSameSitePolicy` is set to `Strict`.
 app.UseSecureCookiePolicy();
 ```
 
+# Read more
+- [Article: ASP.Net Core security - cookies](https://medium.com/c-sharp-programming/asp-net-core-security-cookies-6113ec5698e6)
+
 # References
 - [Mozilla web docs](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies)
