@@ -8,10 +8,7 @@ app.UseCrossOriginResourcePolicy();
 ```
 With options:
 ```csharp
-app.UseCrossOriginResourcePolicy(new CrossOriginResourcePolicyHeaderOptions
-{
-    Policy = CrossOriginResourcePolicy.SameOrigin,
-});
+app.UseCrossOriginResourcePolicy(CrossOriginResourcePolicy.SameOrigin);
 ```
 
 # References
