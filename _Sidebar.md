@@ -3,7 +3,7 @@
   * [Recommended configuration][recommendedconfiguration]
 * [HTTP headers][httpheaders]
   * [Content-Security-Policy][contentsecuritypolicy]
-  * [Cross-Origin Resource Policy] [corp]
+  * [Cross-Origin Resource Policy][corp]
   * [Referrer-Policy][referrerpolicy]
   * [Report-To][reportto]
   * [Strict-Transport-Security (HSTS)][stricttransportsecurity]
