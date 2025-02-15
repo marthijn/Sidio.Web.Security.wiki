@@ -3,6 +3,7 @@
   * [Recommended configuration][recommendedconfiguration]
 * [HTTP headers][httpheaders]
   * [Content-Security-Policy][contentsecuritypolicy]
+  * [Cross-Origin Resource Policy] [corp]
   * [Referrer-Policy][referrerpolicy]
   * [Report-To][reportto]
   * [Strict-Transport-Security (HSTS)][stricttransportsecurity]
@@ -31,3 +32,4 @@
 [reporting]: https://github.com/marthijn/Sidio.Web.Security/wiki/Reporting-API
 [cookies]: https://github.com/marthijn/Sidio.Web.Security/wiki/Cookies
 [testing]: https://github.com/marthijn/Sidio.Web.Security/wiki/Testing
+[corp]: https://github.com/marthijn/Sidio.Web.Security/wiki/Cross-Origin-Resource-Policy
