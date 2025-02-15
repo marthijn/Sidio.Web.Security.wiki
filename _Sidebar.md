@@ -32,4 +32,4 @@
 [reporting]: https://github.com/marthijn/Sidio.Web.Security/wiki/Reporting-API
 [cookies]: https://github.com/marthijn/Sidio.Web.Security/wiki/Cookies
 [testing]: https://github.com/marthijn/Sidio.Web.Security/wiki/Testing
-[corp]: https://github.com/marthijn/Sidio.Web.Security/wiki/Cross-Origin-Resource-Policy
+[corp]: https://github.com/marthijn/Sidio.Web.Security/wiki/Cross%E2%80%90Origin-Resource-Policy
