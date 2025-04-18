@@ -2,6 +2,7 @@ The HTTP protocol describes a set of headers that can be used to secure a websit
 The following headers are supported by this package:
 - [Content-Security-Policy](Content%E2%80%90Security%E2%80%90Policy)
 - [Cross-Origin Resource Policy (CORP)](Cross%E2%80%90Origin-Resource-Policy)
+- [Permissions-Policy](Permissions%E2%80%90Policy-Header)
 - [Referrer-Policy](Referrer%E2%80%90Policy)
 - [Report-To](Report%E2%80%90To)
 - [Strict Transport Security (HSTS)](Strict%E2%80%90Transport%E2%80%90Security-(HSTS))
