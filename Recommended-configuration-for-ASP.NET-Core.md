@@ -37,7 +37,7 @@ app.UseXContentTypeOptions();
 // hsts
 app.UseStrictTransportSecurity();
 
-// referer-policy
-app.UseRefererPolicy();
+// referrer-policy
+app.UseReferrerPolicy();
 
 ```
