@@ -1,5 +1,10 @@
 In `Program.cs`:
 ```csharp
+using Sidio.Web.Security.AspNetCore;
+using Sidio.Web.Security.AspNetCore.ContentSecurityPolicy;
+
+// ...
+
 // ### service configuration:
 builder
     .Services
